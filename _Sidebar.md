@@ -1,6 +1,6 @@
 ## 🐣 소개
 - [팀원 소개](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
-- [기획 및 디자인]()
+- [기획 및 디자인](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [기술 스택]()
 
 ## 📝 규칙
