@@ -26,8 +26,10 @@
 <summary>1주차</summary>
 <div markdown="1">
 
-- [10월 28일 월]()
+- [10월 28일 월](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/24.10.28-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [10월 29일 화](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/10-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [10월 30일 수]()
+
 
 </div>
 </details>
