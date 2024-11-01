@@ -15,8 +15,6 @@
 <summary>1주차</summary>
 <div markdown="1">
 
-- [10월 28일 월]()
-- [10월 29일 화]()
 
 </div>
 </details>
