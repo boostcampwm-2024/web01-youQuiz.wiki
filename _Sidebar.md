@@ -31,6 +31,18 @@
 
 </div>
 </details>
+<details>
+<summary>2주차</summary>
+<div markdown="2">
+
+- [11월 04일 월](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/24.11.04-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11월 05일 화]()
+- [11월 06일 수]()
+- [11월 07일 목]()
+
+</div>
+
+</details>
 
 ## 팀 회고
 - [1주차](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
