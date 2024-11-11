@@ -8,7 +8,7 @@
 - [협업 전략](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
 
 ## ✅ 백로그
-- [1주차 백로그](https://github.com/orgs/boostcampwm-2024/projects/19)
+- [백로그](https://github.com/orgs/boostcampwm-2024/projects/19)
 
 ## 📅 회의록
 <details>
