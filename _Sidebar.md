@@ -62,7 +62,7 @@
 
 - [11월 18일 월](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/24.11.18-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 19일 화](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/24.11.19-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [11월 20일 수]()
+- [11월 20일 수](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/24.11.20-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 21일 목]()
 
 </div>
