@@ -11,9 +11,6 @@
 - [백로그](https://github.com/orgs/boostcampwm-2024/projects/19)
 
 ## 📅 회의록
-<details>
-<summary>1주차</summary>
-<div markdown="1">
 
 
 </div>
