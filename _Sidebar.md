@@ -91,6 +91,4 @@
 - [5주차](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 
-## 📝 학습 기록
-
-## 💻 개발 기록
+## 📝 기술적 도전
