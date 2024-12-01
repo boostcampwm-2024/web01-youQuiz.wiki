@@ -92,31 +92,9 @@
 
 
 ## 📝 기술적 도전
-### 공통
+**공통**
 
-### FE
+**FE**
 
-**< 도훈 >** 
-<br/>
-
--
-
-<br/>
-
-**< 병찬 >** 
-<br/>
-
-- 
-
-### BE
-
-**< 성현 >** 
-<br/>
-
--
-
-<br/>
-
-**< 채원 >** 
-<br/>
-- [nCloud, Docker를 활용해 수동 배포해보기](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/nCloud,-Docker%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-%EC%88%98%EB%8F%99-%EB%B0%B0%ED%8F%AC%ED%95%B4%EB%B3%B4%EA%B8%B0)
+**BE**
+- [[채원] - nCloud, Docker를 활용해 수동 배포해보기](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/nCloud,-Docker%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-%EC%88%98%EB%8F%99-%EB%B0%B0%ED%8F%AC%ED%95%B4%EB%B3%B4%EA%B8%B0)
