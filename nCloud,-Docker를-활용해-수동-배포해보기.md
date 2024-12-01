@@ -1,3 +1,5 @@
+[노션 링크](https://cookie-lentil-cdb.notion.site/nCloud-Docker-9fc5e8a7398d4e239a6a72acfa5a0843?pvs=4)
+
 ## 🚀 도전 목표
 
 1. **nCloud와 Docker를 활용한 배포 경험 쌓기**
@@ -68,29 +70,61 @@
     서버 생성 후 public 서버에 ssh로 접속하기 위해서 Public Subnet에 NACL 규칙을 추가해주었습니다. 
     
     내 IP에서만 ssh로 접속할 수 있도록 허용하는 규칙을 추가해주었고, 이 후 ssh를 통한 접속이 가능하다는 것을 확인하여 제대로 규칙을 추가한 것이라고 판단하였습니다. 
+
+    ![수동배포 문제 1 blur](https://github.com/user-attachments/assets/5438240b-ecf3-4ce6-aee8-9ee12fffd75d)
     
     갑자기 nCloud와 연결된 개인 메일로 아래와 같은 보안 이벤트 알림 메일을 받게 되었습니다. 해당 메일은 SSH Bruteforce 공격이 발생했다는 내용을 담고 있었습니다. 여러 IP에서 내 서버에 SSH 접속을 시도해서 발생한 문제라고 판단하였습니다. 
+
+    <img src="https://github.com/user-attachments/assets/4c7900e5-6a55-4b32-b8fa-ed6da01f2d11" width="400" alt="수동 배포 문제">
+
+
     
     해당 문제를 해결하기 위해서 우선 모든 포트 SSH 접근 차단 인바운드 규칙을 추가해주었습니다. 인바운드 룰이 적용되는 우선 순위가 존재하기 때문에, 내 IP에서의 접근 허용이 우선적으로 적용되고, 그 이후에 다른 모든 IP에 대해서는 접근이 불가능하도록 만들어 외부 IP들의 SSH 접근을 차단했습니다.
+
+    ![수동 배포 문제 3 blur](https://github.com/user-attachments/assets/a9add4d5-4c8b-4924-b8c2-e3653d59f1e4)
+
+
 
 <br/>
     
 2. ACG, ACL 규칙 관련 문제
     
     Public Subnet을 생성하면서 22, 80, 443 port에 대해서 접속을 허용하도록 인바운드 규칙을 추가해주었습니다. 규칙 세팅 후 Docker Hub에서 pull해온 이미지를 실행하면 테스트 프로젝트에 제대로 접속할 수 있을 것이라고 판단했습니다. 하지만 서버에 연결이 되지 않는 문제가 발생했습니다. 
+
+    ![수동 배포 문제 4 blur](https://github.com/user-attachments/assets/53d4cd23-1cd5-4074-af62-37602ffc7d92)
+
     
     - `sudo ufw allow port_number`
         
         ACL 설정만으로는 서버 내부의 포트가 자동으로 열리지 않기 때문에 서버 내부에서도 포트를 허용해주어야 한다는 것을 알았습니다. 그래서 `sudo ufw status` 명령어를 통해 현재 허용된 포트들을 확인하고 추가가 필요한 포트들을 세팅해주었습니다. 
         
         22, 80, 443 포트들에 대해서 public instance에서 허용하도록 설정해주었습니다. 이렇게 세팅을 하고 나서는 제대로 서버에 들어갈 수 있을 것이라고 판단하였는데, 서버에 접속할 수 없었습니다.
+
+
+    <img width="512" alt="수동 배포 문제 5" src="https://github.com/user-attachments/assets/fbba1294-5355-4489-9e47-d11bc185a91c">
+
         
     - ACG 세팅 추가
         
         ACL, ufw 설정이 완료되었는데도 서버에 들어가지지 않아서 어디서 막히고 있는 것인지 찾아보다가 ACG 세팅을 확인해보았습니다. 서버를 생성할 때 NIC 세팅에서 ACG를 default-acg만 세팅해주었기에 default-acg의 인바운드 규칙을 확인해주었습니다.
-        
-        defauls-acg 규칙을 확인해보니, 80, 443 port에 대한 접속이 허용되지 않고 있었습니다. 그래서 80, 443 port에 대한 접속 허용을 위해서 public-acg를 생성해준 후, public-acg를 추가해주었습니다. 
-        
+
+    
+    ![수동 배포 문제 6 blur](https://github.com/user-attachments/assets/2ebf09c5-dae0-4531-be65-b82355ec1b78)
+
+
+       
+    defauls-acg 규칙을 확인해보니, 80, 443 port에 대한 접속이 허용되지 않고 있었습니다. 그래서 80, 443 port에 대한 접속 허용을 위해서 public-acg를 생성해준 후, public-acg를 추가해주었습니다. 
+
+
+
+    <img width="646" alt="수동 배포 문제 7" src="https://github.com/user-attachments/assets/7d2837f5-02cc-4108-a993-2d38f71f3998">
+
+    <img width="651" alt="수동 배포 문제 8" src="https://github.com/user-attachments/assets/98dd07fb-6bcf-4a45-a20f-747391d36ed0">
+
+    <img width="986" alt="수동 배포 문제 9" src="https://github.com/user-attachments/assets/8d1b441b-3a85-4def-92a5-c044d7af8ad9">
+
+
+
     
     위의 과정들을 통해서 서버에 성공적으로 접속할 수 있었습니다. 
     
