@@ -30,12 +30,18 @@
     Docker 공식 문서를 참고하여 1에서 생성한 서버에 Docker를 설치해주었습니다. 
     
     [Docker 공식 페이지](https://docs.docker.com/engine/install/ubuntu/)
+    
+    <img width="790" alt="수동배포 1" src="https://github.com/user-attachments/assets/a9253674-e3f4-4ba5-8a4c-6a6afabec8cf">
+
 
 <br/>
     
 3. Docker 이미지 준비
     
     배포할 애플리케이션에 대해서 Docker 이미지를 생성하고 Docker Hub에 해당 이미지를 push 해두었습니다.  생성한 서버에서 필요한 Docker 이미지를 pull 해옵니다. 
+
+    <img width="881" alt="수동배포 2" src="https://github.com/user-attachments/assets/bac6b0fc-68fc-4062-aa62-c00c68a0d46f">
+
 
 <br/>
     
@@ -48,6 +54,9 @@
 5. `http://호스트IP`로 접속 시도
     
     서버의 외부 IP 주소를 이용해, 브라우저에서 `http://<호스트IP>`로 접속하여 애플리케이션이 정상적으로 실행되는지 확인합니다.
+
+    ![수동 배포 3](https://github.com/user-attachments/assets/7031a9b7-d15b-4bc3-bda6-cc69521492c2)
+
 
 <br/>
 <br/>
