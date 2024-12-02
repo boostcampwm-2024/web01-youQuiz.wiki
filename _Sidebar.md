@@ -10,9 +10,6 @@
 ## ✅ 백로그
 - [백로그](https://github.com/orgs/boostcampwm-2024/projects/19)
 
-## 📅 회의록
-
-
 </div>
 </details>
 
