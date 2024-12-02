@@ -3,10 +3,13 @@
 - [서비스 흐름](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84)
 - [기술 스택](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%E2%9A%92%EF%B8%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
+---
+
 ## 📝 규칙
 - [그라운드 룰](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0) 
 - [협업 전략](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
 
+---
 
 ## 📝 기술적 도전
 **공통**
@@ -16,6 +19,7 @@
 **BE**
 - [[채원] - nCloud, Docker를 활용해 수동 배포해보기](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/nCloud,-Docker%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-%EC%88%98%EB%8F%99-%EB%B0%B0%ED%8F%AC%ED%95%B4%EB%B3%B4%EA%B8%B0)
 
+---
 
 ## 🌈 데일리 스크럼
 <details>
@@ -91,6 +95,7 @@
 </div>
 </details>
 
+---
 
 ## 💭 팀 회고
 - [1주차](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
@@ -99,11 +104,14 @@
 - [4주차](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 - [5주차](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 
+---
+
 ## 🗝️ 팀 멘토링
 - [1주차](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [3주차](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [5주차](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%A9%98%ED%86%A0%EB%A7%81)
 
+---
 
 ## ✅ 백로그
 - [백로그](https://github.com/orgs/boostcampwm-2024/projects/19)
