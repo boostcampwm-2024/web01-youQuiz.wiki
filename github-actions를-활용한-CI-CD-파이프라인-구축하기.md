@@ -43,7 +43,7 @@
 
 프로젝트 적용 전 테스트 CI/CD 파이프라인 구축 과정
 
-[CI/CD 파이프라인 구축 테스트 보러가기](https://www.notion.so/CI-CD-1346ed08ba35807cbe59f3991a3b4482?pvs=21) 
+[테스트 CI/CD 파이프라인 구축 과정 보러가기](https://www.notion.so/CI-CD-1346ed08ba35807cbe59f3991a3b4482?pvs=21) 
 
 <br/>
 
