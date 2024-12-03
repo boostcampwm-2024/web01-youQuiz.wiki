@@ -89,7 +89,7 @@
 <div markdown="2">
 
 - [12월 02일 월](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/24.12.02-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [12월 03일 화]()
+- [12월 03일 화](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/24.12.03-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [12월 04일 수]()
 - [12월 05일 목]()
 
