@@ -11,6 +11,7 @@
 
 ## 📝 기술적 도전
 **공통**
+- [[공통] - 소켓 새로고침 관리하기](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%EC%86%8C%EC%BC%93-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
 **FE**
 
