@@ -20,7 +20,7 @@
 **BE**
 - [[채원] - nCloud, Docker를 활용해 수동 배포해보기](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/nCloud,-Docker%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-%EC%88%98%EB%8F%99-%EB%B0%B0%ED%8F%AC%ED%95%B4%EB%B3%B4%EA%B8%B0)
 - [[채원] - github actions를 활용한 CI CD 파이프라인 구축하기](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/github-actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
-
+- [[성현] - 벌크 삭제: 퀴즈 서비스 삭제 기능 성능 최적화](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%5B%EC%84%B1%ED%98%84%5D-%E2%80%90-%EB%B2%8C%ED%81%AC-%EC%82%AD%EC%A0%9C:-%ED%80%B4%EC%A6%88-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 ## 🌈 데일리 스크럼
 <details>
