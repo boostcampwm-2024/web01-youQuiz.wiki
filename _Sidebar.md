@@ -14,7 +14,7 @@
 - [[공통] - 소켓 새로고침 관리하기](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%EC%86%8C%EC%BC%93-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
 **FE**
-- [[병찬] - React-Query와 Socket과 함께 춤을](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%5B%EB%B3%91%EC%B0%AC%5D-%E2%80%90-React%E2%80%90Query%EC%99%80-Socket%EA%B3%BC-%ED%95%A8%EA%BB%98-%EC%B6%A4%EC%9D%84)  
+- [[병찬] - React-Query와 Socket과 함께 춤을](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/React%E2%80%90Query%EC%99%80-Socket%EA%B3%BC-%ED%95%A8%EA%BB%98-%EC%B6%A4%EC%9D%84)  
 - [[도훈] - 소켓 객체 관리](https://github.com/boostcampwm-2024/web01-youQuiz/wiki/%5B%EB%8F%84%ED%9B%88%5D-%E2%80%90-%EC%86%8C%EC%BC%93-%EA%B0%9D%EC%B2%B4-%EA%B4%80%EB%A6%AC)  
 
 **BE**
